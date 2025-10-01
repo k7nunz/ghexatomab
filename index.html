@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>oiii</title>
+    <style>
+        .video-bg {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100vw;
+            height: 100vh;
+            object-fit: cover;
+            z-index: -1;
+        }
+        @keyframes mexer {
+            0% { transform: translate(-50%, -50%) translateY(0); }
+            50% { transform: translate(-50%, -50%) translateY(-16px); }
+            100% { transform: translate(-50%, -50%) translateY(0); }
+        }
+        @keyframes mexer {
+            0% { transform: translate(-50%, -50%) translateY(0); }
+            50% { transform: translate(-50%, -50%) translateY(-16px); }
+            100% { transform: translate(-50%, -50%) translateY(0); }
+        }
+        body {
+            background-color: #fff;
+            color: #222;
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+        }
+        .container {
+            width: 100vw;
+            height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0;
+            padding: 0;
+        }
+        h1 {
+            margin: 0;
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            animation: mexer 2s ease-in-out infinite;
+            display: inline-block;
+            text-align: center;
+            font-size: 3rem;
+            font-family: 'Segoe UI', Arial, Helvetica, sans-serif;
+            font-weight: bold;
+            color: #fff;
+            text-shadow: 2px 2px 8px rgba(0,0,0,0.7), 0 1px 0 #000;
+        }
+    </style>
+</head>
+<body>
+    <video class="video-bg" autoplay loop muted playsinline>
+        <source src="fundo.mp4" type="video/mp4">
+        <source src="fundo.webm" type="video/webm">
+        <source src="fundo.ogv" type="video/ogg">
+        Seu navegador não suporta vídeo em HTML5.
+    </video>
+    <div class="container">
+        <h1 style="margin:0; position:absolute; top:50%; left:50%; transform:translate(-50%, -50%); animation: mexer 2s ease-in-out infinite; display:inline-block;">oii 👉👈, tudo bem?</h1>
+        <div style="position:absolute; top:65%; left:50%; transform:translate(-50%, 0); display:flex; gap:32px; z-index:1;">
+            <button style="font-size:1.5rem; padding: 12px 32px; border-radius: 8px; border: none; background: #fff; color: #222; font-weight: bold; cursor: pointer; box-shadow: 0 2px 8px rgba(0,0,0,0.15); transition: background 0.2s;" onclick="window.location.href='sim.html'">sim</button>
+            <button style="font-size:1.5rem; padding: 12px 32px; border-radius: 8px; border: none; background: #fff; color: #222; font-weight: bold; cursor: pointer; box-shadow: 0 2px 8px rgba(0,0,0,0.15); transition: background 0.2s;" onclick="window.location.href='nao.html'">não</button>
+        </div>
+    </div>
+</body>
+</html>
